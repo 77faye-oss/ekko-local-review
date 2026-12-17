@@ -1,0 +1,7 @@
+name: qwen-auto-review
+manifest_version: 2
+version: 4.0.0
+api_version: 1
+description: 本机 Agent 按需复核，主模型保持不变。
+provides_hooks: [pre_llm_call, post_tool_call, transform_tool_result, transform_llm_output]
+provides_tools: []

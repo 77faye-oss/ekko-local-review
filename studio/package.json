@@ -1,0 +1,6 @@
+{
+  "name": "studio-plugin-ekko-local-review",
+  "version": "4.0.0",
+  "type": "module",
+  "private": true
+}

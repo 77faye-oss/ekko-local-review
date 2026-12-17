@@ -1,0 +1,62 @@
+{
+  "id": "ekko-local-review",
+  "name": "本地自动复核",
+  "description": "单聊按需调用本机计算、知识检索和复核，新建 Hermes 配置时自动接入。不更换主模型。",
+  "version": "4.0.0",
+  "apiVersion": 1,
+  "server": "server.mjs",
+  "permissions": [
+    "hooks",
+    "http"
+  ],
+  "i18n": {
+    "en": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    },
+    "zh": {
+      "name": "本地自动复核",
+      "description": "单聊按需调用本机计算、知识检索和复核，新建 Hermes 配置时自动接入。不更换主模型。"
+    },
+    "zh-TW": {
+      "name": "本地自动复核",
+      "description": "单聊按需调用本机计算、知识检索和复核，新建 Hermes 配置时自动接入。不更换主模型。"
+    },
+    "ja": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    },
+    "ko": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    },
+    "fr": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    },
+    "es": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    },
+    "de": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    },
+    "pt": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    },
+    "ru": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    },
+    "ar": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    },
+    "tr": {
+      "name": "Local review",
+      "description": "On-demand verification for direct chats and new local Hermes profiles."
+    }
+  }
+}
